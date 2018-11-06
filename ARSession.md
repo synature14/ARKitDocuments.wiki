@@ -2,7 +2,7 @@
 카메라 디바이스와 모션 프로세싱을 관리하는 공유 객체이다.
 
 ## Declaration
-class ARSession : NSObject
+`class ARSession : NSObject`
 
 ## OverView
 ARSession 객체는 ARKit이 증강현실 경험을 만들 수 있도록 주요 프로세스를 조정한다. 움직임을 포착하는 HW에서 데이터를 읽어오는것부터 디바이스에 장착된 카메라를 컨트롤 및 캡처된 카메라 이미지 분석
